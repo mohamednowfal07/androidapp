@@ -35,12 +35,12 @@ class _AuthScreenState extends State<AuthScreen> {
               _islogin ? Text("Login") : Text("Sign up"),
               SizedBox(height: 20),
               const Icon(Icons.password, size: 100, color: Colors.deepPurple),
-              const SizedBox(height: 30),
+              const SizedBox(height: 20),
               const Text(
                 'Auth-Screen',
                 style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
               ),
-              const SizedBox(height: 30),
+              const SizedBox(height: 20),
               TextField(
                 controller: _emailController,
                 decoration: InputDecoration(
@@ -81,14 +81,14 @@ class _AuthScreenState extends State<AuthScreen> {
                       borderRadius: BorderRadius.circular(12)),
                 ),
               ),
-              const SizedBox(height: 30),
+              const SizedBox(height: 10),
               ElevatedButton(
                 onPressed: () {
                   _handleAuth();
                 },
                 child: _islogin ? Text('Login') : Text('Sign up'),
               ),
-              SizedBox(height: 30),
+              SizedBox(height: 10),
               TextButton(
                 onPressed: () {
                   setState(() {
